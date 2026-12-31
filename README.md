@@ -2,7 +2,7 @@
 
 Kalkulator offline dalam satu file HTML. Dari target clinker ke proporsi feeder dan target raw meal per sampel, dengan cek unsur volatil, skenario TSR, dan penilaian AF dan AR baru.
 
-Versi 1.12.12, 8 Desember 2026.
+Versi 1.13.0, 31 Desember 2026.
 
 ## Cara pakai
 
